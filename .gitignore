@@ -1,0 +1,23 @@
+# API Keys
+.env
+
+# Imágenes capturadas por el robot
+captures/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# ROS2
+log/
+build/
+install/
+
+# Archivos temporales
+*.tmp
+/tmp/
+.DS_Store
